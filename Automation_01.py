@@ -13,6 +13,7 @@ response = requests.get(url, headers=headers, timeout=20)
 response.raise_for_status()
 
 simpsons = pd.read_html(StringIO(response.text))
+
 print(simpsons[0])
 
 print(response.status_code)
